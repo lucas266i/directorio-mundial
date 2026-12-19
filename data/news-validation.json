@@ -1,17 +1,18 @@
 {
-  "checked_at": "2026-12-19T17:13:33.648Z",
-  "total_candidates": 467,
-  "total_verified": 459,
-  "removed": 8,
+  "checked_at": "2026-12-19T21:24:32.387Z",
+  "total_candidates": 459,
+  "total_verified": 436,
+  "removed": 23,
   "verified_by_continent": {
-    "América": 87,
-    "Europa": 99,
-    "Asia": 100,
-    "África": 99,
-    "Oceanía": 74
+    "América": 86,
+    "Europa": 93,
+    "Asia": 95,
+    "África": 96,
+    "Oceanía": 66
   },
   "removed_reasons": {
-    "headline_not_detectably_spanish": 5,
-    "http_403": 3
+    "headline_not_detectably_spanish": 6,
+    "http_403": 4,
+    "timeout": 13
   }
 }
